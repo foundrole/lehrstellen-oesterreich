@@ -1,10 +1,10 @@
 # Offene Lehrstellen in Österreich
 
-Lehrstellen und duale Studienplätze in Österreich, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 9. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
+Lehrstellen und duale Studienplätze in Österreich, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 20. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
 
-## 9 Stellen nach Kategorie
+## 20 Stellen nach Kategorie
 
-- [Lehre](#lehre): 9
+- [Lehre](#lehre): 20
 - [Duale Akademie und duales Studium](#duale-akademie-und-duales-studium): 0
 
 ## Mehr auf FoundRole
@@ -22,10 +22,21 @@ Weitere [Lehrstellen auf FoundRole](https://at.foundrole.com/jobs?query=Lehre&ut
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Lehrling Friseur:in 2027 in 1120 Wien](https://at.foundrole.com/jobs/lehrling-friseur-in-at-dm-drogerie-markt-01a2a943-2c31-72ec-aa50-289ba41d6b93?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | dm drogerie markt GmbH · dm drogerie markt | Wien, Wien | 909 €/Monat | 29.12.2026 |
+| [Lehrling Drogist:in 2027 in 1020 Wien](https://at.foundrole.com/jobs/lehrling-drogist-in-at-dm-drogerie-markt-01a2a942-f661-7df2-a287-44af2aa8122a?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | dm drogerie markt GmbH · dm drogerie markt | Wien, Wien | 1.267 €/Monat | 29.12.2026 |
+| [Lehrstelle als Bürokauffrau /-mann 2027 (m/w/d)](https://at.foundrole.com/jobs/lehrstelle-als-burokauffrau-mann-at-klinikum-wels-grieskirchen-gmbh-01a2a9ca-fa93-7bf4-a3f3-78efe3758ce6?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Klinikum Wels-Grieskirchen GmbH | Grieskirchen, Oberösterreich | 1.045 €/Monat | 28.12.2026 |
+| [Lehrstelle als Betriebslogistikkaufmann /-frau 2027 (m/w/d)](https://at.foundrole.com/jobs/lehrstelle-als-betriebslogistikkaufmann-frau-at-klinikum-wels-grieskirchen-gmbh-01a2a812-9412-77c3-8916-7627142b9ffc?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Klinikum Wels-Grieskirchen GmbH | Wels, Oberösterreich | 1.045 €/Monat | 28.12.2026 |
+| [Lehrstelle als Koch/Köchin 2027 (m/w/d)](https://at.foundrole.com/jobs/lehrstelle-als-koch-kochin-at-klinikum-wels-grieskirchen-gmbh-01a2a787-8c54-79a9-9506-41ef09fa9717?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Klinikum Wels-Grieskirchen GmbH | Grieskirchen, Oberösterreich | 1.298 €/Monat | 28.12.2026 |
+| [Lehrling im Einzelhandel (w/m/d)](https://at.foundrole.com/jobs/lehrling-im-einzelhandel-at-schwarz-corporate-solutions-kg-01a2315d-3f2a-74c6-8ce6-19c6f27000af?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Schwarz Corporate Solutions KG | Lienz, Tirol | 1.400 €/Monat | 28.12.2026 |
+| [Lehrling im Einzelhandel (m/w/d) Wiener Straße 12 Top 01, 2301 Groß-Enzersdorf](https://at.foundrole.com/jobs/lehrling-im-einzelhandel-wiener-strasse-12-top-01-at-aldi-hofer-01a2bd32-a4a1-71f2-94a6-ef02cdab80b3?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | ALDI \| HOFER | Gross-Enzersdorf, Niederösterreich | 1.400 €/Monat | 27.12.2026 |
+| [Lehrling im Einzelhandel (m/w/d) Hüttenbrennergasse 5, 1030 Wien](https://at.foundrole.com/jobs/lehrling-im-einzelhandel-huttenbrennergasse-5-at-aldi-hofer-01a2bd32-a077-7d20-91d7-913493f34e00?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | ALDI \| HOFER | Wien, Wien | 1.400 €/Monat | 27.12.2026 |
+| [Lehrling im Einzelhandel (m/w/d) Odoakergasse 38, 1160 Wien](https://at.foundrole.com/jobs/lehrling-im-einzelhandel-odoakergasse-38-at-aldi-hofer-01a2bd32-77df-7e67-9cdd-849c6217fc7a?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | ALDI \| HOFER | Wien, Wien | 1.400 €/Monat | 27.12.2026 |
 | [Lehre Verkäufer / Kaufmann im Einzelhandel (m/w/d) in Wels – Jetzt bewerben!](https://at.foundrole.com/jobs/lehre-verkaufer-kaufmann-im-einzelhandel-jetzt-at-adler-modemarkte-gmbh-01a2a7eb-c9ce-7db0-94c8-a0e83f1796c6?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Adler Modemärkte GmbH | Wels, Oberösterreich | 1.026 €/Monat | 24.12.2026 |
 | [Lehre Verkäufer / Kaufmann im Einzelhandel (m/w/d) in Kapfenberg – Jetzt bewerben!](https://at.foundrole.com/jobs/lehre-verkaufer-kaufmann-im-einzelhandel-jetzt-at-adler-modemarkte-gmbh-01a2a7eb-fcf9-70d2-9997-89c54b4cdd12?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Adler Modemärkte GmbH | Kapfenberg, Steiermark | 1.026 €/Monat | 24.12.2026 |
 | [Lehre Verkäufer / Kaufmann im Einzelhandel (m/w/d) in Tulln an der Donau – Jetzt bewerben!](https://at.foundrole.com/jobs/lehre-verkaufer-kaufmann-im-einzelhandel-jetzt-at-adler-modemarkte-gmbh-01a2a7a0-7129-7f36-839a-801c955a0dbb?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Adler Modemärkte GmbH | Tulln, Niederösterreich | 1.026 €/Monat | 24.12.2026 |
 | [Lehre Verkäufer / Kaufmann im Einzelhandel (m/w/d) in Stockerau – Jetzt bewerben!](https://at.foundrole.com/jobs/lehre-verkaufer-kaufmann-im-einzelhandel-at-adler-modemarkte-gmbh-01a2a7a1-08ec-7227-ba0b-54c57d857c99?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Adler Modemärkte GmbH | Korneuburg, Niederösterreich | 1.026 €/Monat | 24.12.2026 |
+| [LEHRLING BETON- ODER HOCHBAUER:IN](https://at.foundrole.com/jobs/lehrling-beton-oder-hochbauer-in-at-felbermayr-01a2a80b-de46-742d-982a-b5729ba58b51?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Felbermayr | Wels, Oberösterreich | 1.356 €/Monat | 23.12.2026 |
+| [LEHRLING BÜROKAUFMANN/FRAU (M/W/D)](https://at.foundrole.com/jobs/lehrling-burokaufmann-frau-at-felbermayr-01a2a7cb-2352-7644-ba89-48b5679ac2f5?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Felbermayr | Seiersberg, Steiermark | 1.210 €/Monat | 23.12.2026 |
 | [Lehrausbildung Informationstechnologie (m/w/div.)](https://at.foundrole.com/jobs/lehrausbildung-informationstechnologie-at-bosch-01a29e4b-2bf2-7f21-a2e2-b845b128354a?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Bosch | Wien, Wien | 16.716 €/Monat | 22.12.2026 |
 | [Lehrling (m/w/d) im Lehrberuf Lebensmitteltechnolog:in](https://at.foundrole.com/jobs/lehrling-im-lehrberuf-lebensmitteltechnolog-in-at-vivatis-holding-ag-01a2a7a3-cacf-7411-9222-ad9b8e9a555e?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | VIVATIS Holding AG | St. Pölten, Niederösterreich | 1.256 €/Monat | 22.12.2026 |
 | [Lehre Brief- und Paketlogistik Schwerpunkt Distribution (w/m/d) 4121 Altenfelden (Altenfelden, Oberösterreich, AT, 4121)](https://at.foundrole.com/jobs/lehre-brief-und-paketlogistik-schwerpunkt-distribution-at-osterreichische-post-ag-01a2a787-0e1b-704f-b835-5c0367da80a2?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Österreichische Post AG | Altenfelden, Oberösterreich | 1.059 €/Monat | 22.12.2026 |
