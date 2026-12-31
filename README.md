@@ -1,10 +1,10 @@
 # Offene Lehrstellen in Österreich
 
-Lehrstellen und duale Studienplätze in Österreich, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 25. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
+Lehrstellen und duale Studienplätze in Österreich, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 39. Jeder Jobtitel führt zur Stellenanzeige auf FoundRole.
 
-## 25 Stellen nach Kategorie
+## 39 Stellen nach Kategorie
 
-- [Lehre](#lehre): 25
+- [Lehre](#lehre): 39
 - [Duale Akademie und duales Studium](#duale-akademie-und-duales-studium): 0
 
 ## Mehr auf FoundRole
@@ -22,8 +22,22 @@ Weitere [Lehrstellen auf FoundRole](https://at.foundrole.com/jobs?query=Lehre&ut
 
 | Stelle | Unternehmen | Ort | Gehalt | Veröffentlicht |
 | --- | --- | --- | --- | --- |
-| [Lehrling Kosmetiker:in & Fußpfleger:in 2027 in 1160 Wien](https://at.foundrole.com/jobs/lehrling-kosmetiker-in-and-fusspfleger-in-at-dm-drogerie-markt-01a2a943-1560-7ff4-9c3f-302a33de0cb3?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | dm drogerie markt GmbH · dm drogerie markt | Wien, Wien | 941 €/Monat | 30.12.2026 |
-| [Lehrling Friseur:in 2027 in 1120 Wien](https://at.foundrole.com/jobs/lehrling-friseur-in-at-dm-drogerie-markt-01a2a943-2c31-72ec-aa50-289ba41d6b93?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | dm drogerie markt GmbH · dm drogerie markt | Wien, Wien | 909 €/Monat | 29.12.2026 |
+| [Lehre als Einzelhandelskaufmann/frau (m/w/d) 2027](https://at.foundrole.com/jobs/lehre-als-einzelhandelskaufmann-frau-at-metro-digital-01a2cb4e-11c8-7512-9458-e117a305049e?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | METRO.digital | Wien, Wien | 1.056 €/Monat | 31.12.2026 |
+| [Lehre als Einzelhandelskaufmann/frau (m/w/d) 2027](https://at.foundrole.com/jobs/lehre-als-einzelhandelskaufmann-frau-at-metro-digital-01a2c7c0-d527-70d9-841c-3988873903f5?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | METRO.digital | Wels, Oberösterreich | 1.056 €/Monat | 30.12.2026 |
+| [Lehre als Bürokaufmann/frau (m/w/d) 2027](https://at.foundrole.com/jobs/lehre-als-burokaufmann-frau-at-metro-digital-01a2c75b-f41d-761d-8749-b0c0dcaee722?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | METRO.digital | Vösendorf, Niederösterreich | 1.056 €/Monat | 30.12.2026 |
+| [Lehre als Betriebslogistikkaufmann/frau (m/w/d) 2027](https://at.foundrole.com/jobs/lehre-als-betriebslogistikkaufmann-frau-at-metro-digital-01a2c790-0d66-7c8b-a550-7cf64e3eca9d?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | METRO.digital | St. Pölten, Niederösterreich | 1.056 €/Monat | 30.12.2026 |
+| [Lehrling - Koch (m/w/x) \| Start 09.2027 \| Schwechat & Seibersdorf](https://at.foundrole.com/jobs/lehrling-koch-at-eurest-osterreich-gmbh-01a2c6fd-f064-7c66-804a-fe62a10a648a?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Eurest Österreich GmbH | Schwechat, Niederösterreich | 1.090 €/Monat | 30.12.2026 |
+| [Lehre im Großhandel (m/w/d) 2027](https://at.foundrole.com/jobs/lehre-im-grosshandel-at-metro-digital-01a2c75b-d1bc-77b8-a931-17248214270a?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | METRO.digital | Spittal an der Drau, Kärnten | 1.056 €/Monat | 30.12.2026 |
+| [Lehrling - Koch (m/w/x) \| Start 09.2027](https://at.foundrole.com/jobs/lehrling-koch-at-eurest-osterreich-gmbh-01a2c6fd-f065-7a07-9512-0a61ca7241dd?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Eurest Österreich GmbH | Linz, Oberösterreich | 1.090 €/Monat | 30.12.2026 |
+| [Lehrling - Konditor (m/w/x) \| Start 09.2027 \| Wien](https://at.foundrole.com/jobs/lehrling-konditor-at-eurest-osterreich-gmbh-01a2c6fd-f063-7ba3-8385-077364790db4?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Eurest Österreich GmbH | Wien, Wien | 1.090 €/Monat | 30.12.2026 |
+| [Lehrling - Koch (m/w/x) \| Start 09.2027 \| Wien](https://at.foundrole.com/jobs/lehrling-koch-at-eurest-osterreich-gmbh-01a2c6fd-f065-7f05-bd5f-f32e641dcf04?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Eurest Österreich GmbH | Wien, Wien | 1.090 €/Monat | 30.12.2026 |
+| [Lehrling im Einzelhandel (m/w/d) Hofer Straße 1, 4843 Ampflwang](https://at.foundrole.com/jobs/lehrling-im-einzelhandel-hofer-strasse-1-at-aldi-hofer-01a1fa3c-ade0-72c1-864b-dcf804bf9212?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | ALDI \| HOFER | Ampflwang im Hausruckwald, Oberösterreich | 1.400 €/Monat | 29.12.2026 |
+| [Lehrling im Einzelhandel (m/w/d) Gewerbeparkstraße 2, 3500 Krems an der Donau](https://at.foundrole.com/jobs/lehrling-im-einzelhandel-gewerbeparkstrasse-2-at-aldi-hofer-01a2c7d5-bed1-7e3c-a105-817bb8aad2c1?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | ALDI \| HOFER | Krems an der Donau, Niederösterreich | 1.400 €/Monat | 29.12.2026 |
+| [Lehrling im Einzelhandel (m/w/d) Halbenrainerstraße 9, 8490 Bad Radkersburg](https://at.foundrole.com/jobs/lehrling-im-einzelhandel-halbenrainerstrasse-9-at-aldi-hofer-01a2c7d5-af39-7b5b-9ef4-956959ee7209?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | ALDI \| HOFER | Bad Radkersburg, Steiermark | 1.400 €/Monat | 29.12.2026 |
+| [Lehrling im Einzelhandel (m/w/d) Großenzersd.Str./Lohwagg. 2, 1220 Wien](https://at.foundrole.com/jobs/lehrling-im-einzelhandel-grossenzersd-str-lohwagg-2-at-aldi-hofer-01a2c7d5-9b94-7d6e-b26f-e3be9ce47c5f?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | ALDI \| HOFER | Wien, Wien | 1.400 €/Monat | 29.12.2026 |
+| [Lehrling im Einzelhandel (m/w/d) Ziegelhofstraße 24, 1220 Wien](https://at.foundrole.com/jobs/lehrling-im-einzelhandel-ziegelhofstrasse-24-at-aldi-hofer-01a2c7a1-bcd4-7a47-949b-69e0a04d736e?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | ALDI \| HOFER | Wien, Wien | 1.400 €/Monat | 29.12.2026 |
+| [Lehrling im Einzelhandel (m/w/d) Hauptstraße 47, 2285 Leopoldsdorf im Marchfelde](https://at.foundrole.com/jobs/lehrling-im-einzelhandel-hauptstrasse-47-at-aldi-hofer-01a2c7a1-bcd2-7895-892b-38d0ffc7979d?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | ALDI \| HOFER | Leopoldsdorf bei Wien, Niederösterreich | 1.400 €/Monat | 29.12.2026 |
+| [Lehrling im Einzelhandel (m/w/d) Wangari-Maathai-Platz 4, 1220 Wien](https://at.foundrole.com/jobs/lehrling-im-einzelhandel-wangari-maathai-platz-4-at-aldi-hofer-01a2c7a1-bcd3-79e8-9b8c-8fa2fa70a60b?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | ALDI \| HOFER | Wien, Wien | 1.400 €/Monat | 29.12.2026 |
 | [Lehrling Drogist:in 2027 in 1020 Wien](https://at.foundrole.com/jobs/lehrling-drogist-in-at-dm-drogerie-markt-01a2a942-f661-7df2-a287-44af2aa8122a?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | dm drogerie markt GmbH · dm drogerie markt | Wien, Wien | 1.267 €/Monat | 29.12.2026 |
 | [Lehre 2027 Speditionskauffrau/Speditionskaufmann Linz](https://at.foundrole.com/jobs/lehre-speditionskauffrau-speditionskaufmann-at-kuehne-plus-nagel-01a2c220-3262-7e8c-a10d-4350f3b2be78?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Kuehne+Nagel | Linz, Oberösterreich | 1.000 €/Monat | 28.12.2026 |
 | [Lehrstelle als Bürokauffrau /-mann 2027 (m/w/d)](https://at.foundrole.com/jobs/lehrstelle-als-burokauffrau-mann-at-klinikum-wels-grieskirchen-gmbh-01a2a9ca-fa93-7bf4-a3f3-78efe3758ce6?utm_source=github&utm_medium=repo&utm_campaign=at-lehre) | Klinikum Wels-Grieskirchen GmbH | Grieskirchen, Oberösterreich | 1.045 €/Monat | 28.12.2026 |
